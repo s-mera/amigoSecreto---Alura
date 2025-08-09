@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigo Secreto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="custom-background">
+    <div class="container">
+        <h1>Amigo Secreto</h1>
+        
+        <div class="input-section">
+            <input type="text" id="nombreAmigo" placeholder="Ingresa el nombre de un amigo">
+            <button onclick="agregarAmigo()">Añadir</button>
+        </div>
+        
+        <div class="lista-section">
+            <h3>Lista de amigos:</h3>
+            <ul id="listaAmigos"></ul>
+        </div>
+        
+        <div class="sorteo-section">
+            <button onclick="sortearAmigo()" id="btnSortear">Sortear Amigo</button>
+            <button onclick="reiniciarJuego()" id="btnReiniciar">Reiniciar</button>
+            <div id="resultado"></div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

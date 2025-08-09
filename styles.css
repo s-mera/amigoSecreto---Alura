@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.8) 0%, rgba(118, 75, 162, 0.8) 100%);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+body.custom-background {
+    background-image: url('/img/one.jpg'); 
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+.input-section {
+    margin-bottom: 30px;
+}
+
+#nombreAmigo {
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    width: 70%;
+    font-size: 16px;
+    margin-right: 10px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#nombreAmigo:focus {
+    border-color: #667eea;
+}
+
+button {
+    padding: 15px 25px;
+    background: linear-gradient(45deg, #8dbbe0, #a4a5ff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.lista-section {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.lista-section h3 {
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#listaAmigos {
+    list-style: none;
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    min-height: 100px;
+}
+
+#listaAmigos li {
+    padding: 10px;
+    margin: 5px 0;
+    background: white;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    font-weight: bold;
+    color: #333;
+}
+
+#btnSortear {
+    background: linear-gradient(45deg, #00af58, #0d7936);
+    font-size: 18px;
+    padding: 18px 35px;
+    margin: 10px;
+}
+
+#btnReiniciar {
+    background: linear-gradient(45deg, #dc3545, #c82333);
+    font-size: 18px;
+    padding: 18px 35px;
+    margin: 10px;
+}
+
+#resultado {
+    font-size: 20px;
+    font-weight: bold;
+    color: #28a745;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.error {
+    color: #dc3545;
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    
+    #nombreAmigo {
+        width: 100%;
+        margin-bottom: 10px;
+        margin-right: 0;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+}
